@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4285F4,50:34A853,100:FBBC05&height=200&section=header&text=Bonjour%2C%20I%27m%20L%C3%A9o&fontSize=46&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" alt="Bonjour, I'm Léo" />
 
 <a href="https://leok.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Red+Hat+Mono&size=22&pause=1200&color=4285F4&center=true&vCenter=true&width=620&lines=Tech+Lead+Cloud+%26+Data+in+Bordeaux;Google+Cloud+%C2%B7+Terraform+%C2%B7+FinOps;AI-native+engineering+with+Claude+Code" alt="Tech Lead Cloud & Data, Google Cloud, Terraform, FinOps, AI-native engineering" />
+  <img src="https://readme-typing-svg.demolab.com?font=Red+Hat+Mono&size=22&pause=1200&color=4285F4&center=true&vCenter=true&width=620&lines=Tech+Lead+Cloud+%26+Data+in+Bordeaux;Google+Cloud+%C2%B7+Terraform+%C2%B7+FinOps;AI-native+engineering+with+Claude+Code+%26+Codex" alt="Tech Lead Cloud & Data, Google Cloud, Terraform, FinOps, AI-native engineering with Claude Code and Codex" />
 </a>
 
 <p>
@@ -15,7 +15,7 @@
 
 </div>
 
-I build cloud and data platforms on **Google Cloud** (BigQuery, Dataflow, Cloud Run, Vertex AI), keep infrastructure as code and cloud bills under control with **Terraform**, and put GenAI into production. My team works AI-native: Claude Code is part of how we ship, every day.
+I build cloud and data platforms on **Google Cloud** (BigQuery, Dataflow, Cloud Run, Vertex AI), keep infrastructure as code and cloud bills under control with **Terraform**, and put GenAI into production. My team works AI-native: Claude Code is part of how we ship, every day. I also built [**Claudex**](https://github.com/leo-kling/herdr-claudex), which runs Claude Code and Codex agents as a team: a lead splits the work, devs code in parallel, and nothing merges without my go.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="Google Cloud" title="Google Cloud" />
@@ -34,6 +34,7 @@ I build cloud and data platforms on **Google Cloud** (BigQuery, Dataflow, Cloud 
 
 | Project | What it does | ⭐ |
 |---|---|:---:|
+| [**Claudex**](https://github.com/leo-kling/herdr-claudex) | Run coding agents as a team in [Herdr](https://herdr.dev): a lead (Claude Code or Codex) splits your request, devs work in parallel in their own Git worktrees, and you watch them live and merge on your go. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/leo-kling/herdr-claudex?style=flat-square&label=&color=rgba(0%2C0%2C0%2C0)" /><img src="https://img.shields.io/github/stars/leo-kling/herdr-claudex?style=flat-square&label=&color=white" alt="stars" /></picture> |
 | [**Defuse**](https://github.com/leo-kling/terraform-google-defuse) | Defuse surprise Google Cloud bills: a kill switch that cuts billing when spend reaches your budget. Terraform module. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/leo-kling/terraform-google-defuse?style=flat-square&label=&color=rgba(0%2C0%2C0%2C0)" /><img src="https://img.shields.io/github/stars/leo-kling/terraform-google-defuse?style=flat-square&label=&color=white" alt="stars" /></picture> |
 | [**gcp‑metrics‑based‑kill‑switch**](https://github.com/leo-kling/gcp-metrics-based-kill-switch) | An unorthodox GCP kill switch driven by metrics, to stop Denial-of-Wallet incidents in minutes. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/leo-kling/gcp-metrics-based-kill-switch?style=flat-square&label=&color=rgba(0%2C0%2C0%2C0)" /><img src="https://img.shields.io/github/stars/leo-kling/gcp-metrics-based-kill-switch?style=flat-square&label=&color=white" alt="stars" /></picture> |
 
