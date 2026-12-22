@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4285F4,50:34A853,100:FBBC05&height=200&section=header&text=Bonjour%2C%20I%27m%20L%C3%A9o&fontSize=46&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" alt="Bonjour, I'm Léo" />
 
 <a href="https://leok.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Red+Hat+Mono&size=22&pause=1200&color=4285F4&center=true&vCenter=true&width=620&lines=Tech+Lead+Cloud+%26+Data+in+Bordeaux;Google+Cloud+%C2%B7+Terraform+%C2%B7+FinOps;AI-native+engineering+with+Claude+Code+%26+Codex" alt="Tech Lead Cloud & Data, Google Cloud, Terraform, FinOps, AI-native engineering with Claude Code and Codex" />
+  <img src="https://readme-typing-svg.demolab.com?font=Red+Hat+Mono&size=22&pause=1200&color=4285F4&center=true&vCenter=true&width=620&lines=Tech+Lead+Cloud+%26+Data+in+Bordeaux;Google+Cloud+%C2%B7+Terraform+%C2%B7+FinOps;AI-native%3A+Claude+Code%2C+Codex%2C+Antigravity" alt="Tech Lead Cloud & Data, Google Cloud, Terraform, FinOps, AI-native engineering with Claude Code, Codex and Antigravity" />
 </a>
 
 <p>
